@@ -1,0 +1,20 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\main",
+    "\\src\\main\\java",
+    "\\src\\main\\java\\com",
+    "\\src\\main\\java\\com\\cleancode",
+    "\\src\\main\\java\\com\\cleancode\\martinfowler",
+    "\\src\\main\\java\\com\\cleancode\\martinfowler\\videostore",
+    "\\src\\test",
+    "\\src\\test\\java",
+    "\\src\\test\\java\\com",
+    "\\src\\test\\java\\com\\cleancode",
+    "\\src\\test\\java\\com\\cleancode\\martinfowler",
+    "\\src\\test\\java\\com\\cleancode\\martinfowler\\videostore"
+  ],
+  "SelectedNode": "\\src\\main\\java\\com\\cleancode\\martinfowler\\videostore\\ChildrenPrice.java",
+  "PreviewInSolutionExplorer": false
+}
